@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('../image/background/bg1.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#aside {
+    width: 406px;
+    height: 100%;
+    left: 261px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    background: #ffffff;
+}
+
+.top {
+    width: 100%;
+    height: 15%;
+    top: 0;
+    position: absolute;
+}
+.asidecut1 {
+    display: block;
+    width: 100%;
+    height: 1px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #e6e6e6;
+    position: absolute;
+}
+#asidecut2,
+.asidecut2 {
+    display: block;
+    width: 1px;
+    height: 100%;
+    left: 667px;
+    top: 0;
+    background:  #e6e6e6;;
+    position: fixed;
+    z-index: 10;
+    overflow: hidden;
+}
+
+
+.navlinecut {
+   display: block;
+    height: 100%;
+    width: 1px;
+    right: 0;
+    bottom: 0;
+    background: #e6e6e6;
+    position: absolute; 
+}
+
+body {
+    font-family: Segoe, Arial, sans-serif;
+    background-color: transparent;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.custom-scroll-area {
+    height: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 0.8rem; /* 避免内容紧贴滚动条 */
+    scroll-behavior: smooth;
+}
+
+/* 页面主体：固定为全屏，取消原有居中 Flex 布局，下面是AI写的 */
+#main {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+#content {
+    position: fixed;
+    left: 667px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: 100vh;
+    margin: 0;
+    padding: 32px 40px 48px;
+    box-sizing: border-box;
+    background: transparent;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body.post-page #content {
+    background: #ffffff;
+}
+#article {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    color: #111;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    line-height: 1.8;
+}
+
+#article img,
+#article video,
+#article table {
+    max-width: 100%;
+}
+
+#article pre,
+#article code {
+    max-width: 100%;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+body.home-page #content {
+    display: none;
+}
+
+.post-list,
+.page-nav {
+    max-width: 100%;
+}

@@ -1,0 +1,343 @@
+nav {
+    width: 261px;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1;
+    background: #176bb1c2;
+    backdrop-filter: blur(3px);
+}
+.home {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    left: 0;
+    bottom: 0;
+    display: block;
+    overflow: hidden;
+    background: #0078d7;
+    z-index: 20;
+}
+.home > a {
+    position: absolute;
+    z-index: 10;
+    inset: 0;
+}
+.home .glare {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+} 
+.home .hoverLayer {
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        pointer-events: none;
+    }
+.home .hoverGlare {
+        position: absolute;
+        background-image: radial-gradient(circle at center, rgba(255,255,255, 0.7) 0%, rgba(255,255,255,0.1) 100%);
+        transform: translate(-100px, -100px);
+        width: 200%;
+        height: 200%;
+        opacity: 0.4;
+        }
+.home .clickGlare {
+        position: absolute;
+        z-index: 2;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        pointer-events: none;
+        opacity: 0;
+        filter: blur(25px);
+        background-image: radial-gradient(rgba(255, 255, 255, 0.397) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+.link1.ripple,
+.home .ripple,
+.about .ripple {
+    animation-name: ripple;
+    animation-duration: 1.3s;
+    animation-timing-function: ease-in;
+}
+
+    @keyframes ripple {
+      0% {
+        transform: scale(0);
+        opacity: 0.5;
+      }
+
+    100% {
+            transform: scale(3.2);
+            transform: scale(5);
+            opacity: 0;
+        }
+    }
+
+    .link1 {
+    position: absolute;
+    width: 46px;
+    height: 48px;
+    left: 48px;
+    bottom: 0;
+    display: block;
+    overflow: hidden;
+    background: #0078d700;
+    z-index: 20;
+}
+.link1 > a {
+    position: absolute;
+    z-index: 10;
+    inset: 0;
+}
+.link1 .glare {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+} 
+.link1 .hoverLayer {
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        pointer-events: none;
+    }
+.link1 .hoverGlare {
+        position: absolute;
+        background-image: radial-gradient(circle at center, rgba(255,255,255, 0.7) 0%, rgba(255,255,255,0.1) 100%);
+        transform: translate(-100px, -100px);
+        width: 200%;
+        height: 200%;
+        opacity: 0.4;
+        }
+.link1 .clickGlare {
+        position: absolute;
+        z-index: 2;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        pointer-events: none;
+        opacity: 0;
+        filter: blur(25px);
+        background-image: radial-gradient(rgba(255, 255, 255, 0.397) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+
+
+.about {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    left: 213px;
+    bottom: 0;
+    display: block;
+    overflow: hidden;
+    background: #0078d700;
+    z-index: 20;
+}
+.about > a {
+    position: absolute;
+    z-index: 10;
+    inset: 0;
+}
+.about .glare {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+} 
+.about .hoverLayer {
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        pointer-events: none;
+    }
+.about .hoverGlare {
+        position: absolute;
+        background-image: radial-gradient(circle at center, rgba(255,255,255, 0.7) 0%, rgba(255,255,255,0.1) 100%);
+        transform: translate(-100px, -100px);
+        width: 200%;
+        height: 200%;
+        opacity: 0.4;
+        }
+.about .clickGlare {
+        position: absolute;
+        z-index: 2;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        pointer-events: none;
+        opacity: 0;
+        filter: blur(25px);
+        background-image: radial-gradient(rgba(255, 255, 255, 0.397) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+.link1.ripple,
+.home .ripple,
+.about .ripple {
+    animation-name: ripple;
+    animation-duration: 1.3s;
+    animation-timing-function: ease-in;
+}
+
+    @keyframes ripple {
+      0% {
+        transform: scale(0);
+        opacity: 0.5;
+      }
+
+    100% {
+            transform: scale(3.2);
+            transform: scale(5);
+            opacity: 0;
+        }
+    }
+/* 导航底部按钮：链接必须铺满整个按钮区域 */
+.link1 .glare > a,
+.home .glare > a,
+.about .glare > a {
+    position: absolute;
+    z-index: 20;
+    inset: 0;
+    display: block;
+    cursor: pointer;
+}
+/*
+复制自废案
+    tile {
+
+    .tile {
+        position: relative;
+        width: 300px;
+        height: 150px;
+        perspective: 700px;
+    }
+    
+    .hoverLayer {
+        position: absolute;
+        z-index: 1;
+        width: 800%;
+        height: 100%;
+    }
+    .hoverGlare {
+        position: absolute;
+        background-image: radial-gradient(circle at center, rgba(255,255,255, 0.7) 0%, rgba(255,255,255,0.1) 100%);
+        transform: translate(-100px, -100px);
+        width: 800px;
+        height: 400px;
+        opacity: 0.4;
+        }
+        .clickGlare {
+        position: absolute;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        pointer-events: none;
+        opacity: 0;
+        filter: blur(5px);
+        background-image: radial-gradient(rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+
+    .ripple {
+        animation-name: ripple;
+        animation-duration: 1.3s;
+        animation-timing-function: ease-in;
+    }
+
+    @keyframes ripple {
+      0% {
+        transform: scale(0);
+        opacity: 0.5;
+      }
+
+    100% {
+        transform: scale(3.2);
+        transform: scale(5);
+        opacity: 0;
+    }
+
+    }
+    .box-container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d;
+        transition: transform 0.5s;
+        transform-origin: 50% 50% -75px;
+        overflow:visible;
+    }
+    .front {
+        background-color: rgb(3, 122, 241);
+        position: absolute;
+        width: 300px;
+        height: 150px;
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+        
+    }
+    .back {
+        background-color: rgb(255, 0, 0);
+        position: absolute;
+        width: 300px;
+        height: 150px;
+        transform: translateZ(-150px) rotateZ(180deg) rotateY(180deg);
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+    
+    }
+    .top {
+        background-color: rgb(27, 151, 89);
+        position: absolute;
+        width: 300px;
+        height: 150px;
+        transform: translate3d(0,-75px,-75px) rotateX(90deg);
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+
+    }
+    .bottom {
+        background-color: rgb(107, 107, 0);
+        position: absolute;
+        width: 300px;
+        height: 150px;
+        transform: translate3d(0,75px,-75px) rotateX(-90deg);
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+
+    }
+    .left {
+        background-color: rgb(255, 96, 48);
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        transform: translate3d(-75px,0,-75px) rotateY(-90deg);
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+
+    }
+    .right {
+       background-color: rgb(30, 97, 48);
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        transform: translate3d(225px,0,-75px) rotateY(90deg);
+        transition: transform 0.5s;
+        text-align: center;
+        color: white;
+
+
+
+    }
+    
+
+}
